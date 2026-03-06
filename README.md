@@ -1,38 +1,34 @@
-# Python Flask To-Do App
+Project Overview
 
-This is a simple to-do list web application built using Flask. Tasks are stored in memory for demonstration purposes.
+This project is a React-based web application developed to demonstrate modern frontend development using the React framework. The application showcases component-based architecture, reusable UI elements, and interactive user interfaces.
 
-## Setup
+The project is designed to help understand how React applications are structured and how components interact with each other to build dynamic web pages.
+Technologies Used
 
-1. Create a virtual environment and activate it:
+React.js
 
-   ```bash
-   python -m venv venv
-   # Windows
-   venv\Scripts\activate
-   # macOS/Linux
-   source venv/bin/activate
-   ```
+JavaScript (ES6+)
 
-2. Install dependencies:
+HTML5
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+CSS3
 
-3. Run the application:
+Node.js
 
-   ```bash
-   python app.py
-   ```
+npm
+Usage
 
-4. Open your browser at `http://127.0.0.1:5000`.
+After running the project, the application will open in the browser where users can interact with the interface and view the components rendered dynamically using React.
+Learning Outcomes
 
-## Features
+This project helps in understanding:
 
-- Add new tasks
-- Delete existing tasks
+React component structure
 
-## Notes
+JSX syntax
 
-This implementation uses an in-memory list so data is lost each time the server restarts. For persistence, integrate a database or file storage.
+State and props
+
+Project organization in React
+
+Running and managing React applications
